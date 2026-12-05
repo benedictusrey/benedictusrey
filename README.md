@@ -62,7 +62,7 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 </tbody>
 </table>
 
-### Windows utilities
+### Desktop utilities
 
 <div align="center">
   <img src="assets/screenshots/monitormate-today.png" width="830" alt="MonitorMate's Today screen, with the daily light schedule and focus time.">
@@ -80,6 +80,10 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 <tr>
 <td><img src="assets/apps/monitormate.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MonitorMate"><strong>MonitorMate</strong></a><br>Display comfort, break reminders and focus time. Data stays on this PC.<br><sub>Windows x64. Mac and Linux get a reminder preview.</sub></td>
 <td><a href="https://github.com/benedictusrey/MonitorMate/blob/main/docs/INSTALLATION.md"><strong>Preview build</strong></a><br><img src="https://img.shields.io/github/downloads/benedictusrey/MonitorMate/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
+</tr>
+<tr>
+<td><img src="assets/apps/katabridge.png" width="40" alt=""> <a href="https://github.com/benedictusrey/KataBridge"><strong>KataBridge</strong></a><br>Offline Indonesian–English desktop dictionary paired with KBBI Edisi VI definitions.<br><sub>Windows, macOS, Linux</sub></td>
+<td><a href="https://github.com/benedictusrey/KataBridge/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/KataBridge?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/KataBridge/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 </tr>
 <tr>
 <td><img src="assets/apps/tweak4windows.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Tweak4Windows"><strong>Tweak4Windows</strong></a><br>Reversible Windows tweaks, system inventory and maintenance previews, in one portable app.<br><sub>Windows 10/11, portable zip</sub></td>
