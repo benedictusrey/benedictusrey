@@ -59,6 +59,10 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 <td><img src="assets/apps/antigravity-monitor.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Antigravity-Monitor"><strong>Antigravity-Monitor</strong></a><br>Know your context and your model limits in Antigravity and VS Code.<br><sub>Needs Node.js 22+</sub></td>
 <td><a href="https://github.com/benedictusrey/Antigravity-Monitor/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Antigravity-Monitor?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/Antigravity-Monitor/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 </tr>
+<tr>
+<td><img src="assets/apps/figurista.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Figurista"><strong>Figurista</strong></a><br>Makes journal-ready research figures in Python and checks them against journal rules, from Claude Code, Codex or Antigravity.<br><sub>Needs Python 3.11+</sub></td>
+<td><a href="https://github.com/benedictusrey/Figurista#quick-start"><strong>Install</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Figurista?style=flat-square&amp;color=1E7F74" alt="Latest release"></td>
+</tr>
 </tbody>
 </table>
 
@@ -84,6 +88,10 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 <tr>
 <td><img src="assets/apps/katabridge.png" width="40" alt=""> <a href="https://github.com/benedictusrey/KataBridge"><strong>KataBridge</strong></a><br>Offline Indonesian–English desktop dictionary paired with KBBI Edisi VI definitions.<br><sub>Windows, macOS, Linux</sub></td>
 <td><a href="https://github.com/benedictusrey/KataBridge/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/KataBridge?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/KataBridge/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
+</tr>
+<tr>
+<td><img src="assets/apps/markflow.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MarkFlow"><strong>MarkFlow</strong></a><br>Markdown editor with a familiar ribbon, live styling and a one-key preview. Files stay plain .md.<br><sub>Windows, macOS, Linux</sub></td>
+<td><a href="https://github.com/benedictusrey/MarkFlow/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/MarkFlow?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/MarkFlow/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 </tr>
 <tr>
 <td><img src="assets/apps/tweak4windows.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Tweak4Windows"><strong>Tweak4Windows</strong></a><br>Reversible Windows tweaks, system inventory and maintenance previews, in one portable app.<br><sub>Windows 10/11, portable zip</sub></td>
