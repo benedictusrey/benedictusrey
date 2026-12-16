@@ -61,7 +61,7 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 </tr>
 <tr>
 <td><img src="assets/apps/figurista.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Figurista"><strong>Figurista</strong></a><br>Makes journal-ready research figures in Python and checks them against journal rules, from Claude Code, Codex or Antigravity.<br><sub>Needs Python 3.11+</sub></td>
-<td><a href="https://github.com/benedictusrey/Figurista#quick-start"><strong>Install</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Figurista?style=flat-square&amp;color=1E7F74" alt="Latest release"></td>
+<td><a href="https://github.com/benedictusrey/Figurista#quick-start"><strong>Install</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Figurista?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><a href="https://github.com/benedictusrey/Figurista#journal-profiles"><img src="https://img.shields.io/badge/rule_sets-8-7A4A2C?style=flat-square" alt="8 verified journal rule sets"></a></td>
 </tr>
 </tbody>
 </table>
