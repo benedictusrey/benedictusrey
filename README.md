@@ -72,6 +72,11 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 <td><a href="https://github.com/benedictusrey/Figurista#quick-start"><strong>Install</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Figurista?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><a href="https://github.com/benedictusrey/Figurista#journal-profiles"><img src="https://img.shields.io/badge/rule_sets-8-7A4A2C?style=flat-square" alt="8 verified journal rule sets"></a></td>
 <td align="center"><a href="https://github.com/benedictusrey/Figurista/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/Figurista?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="Figurista stars"></a></td>
 </tr>
+<tr>
+<td><img src="assets/apps/design-anything.png" width="40" alt=""> <a href="https://github.com/benedictusrey/design-anything"><strong>Design Anything</strong></a><br>Helps coding agents design websites, apps, posters, icons and video, with clear rules and a review step before you see the result.<br><sub>Tested in Claude Code. Also installs in Codex, Cursor, Gemini CLI and Antigravity.</sub></td>
+<td><a href="https://github.com/benedictusrey/design-anything#quick-start"><strong>Install</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/design-anything?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><a href="https://github.com/benedictusrey/design-anything#the-ten-engines"><img src="https://img.shields.io/badge/rule_files-10-7A4A2C?style=flat-square" alt="10 rule files"></a></td>
+<td align="center"><a href="https://github.com/benedictusrey/design-anything/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/design-anything?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="Design Anything stars"></a></td>
+</tr>
 </tbody>
 </table>
 
