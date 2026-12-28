@@ -8,7 +8,7 @@
 
 I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in their own windows. I'm also a PhD student in Nagoya, Japan, studying how wood breaks down with hyperspectral imaging, X-ray CT and Python.
 
-**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, the most-starred app.
+**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, the most-starred app · [Buy me a coffee](https://buymeacoffee.com/benedictusrey)
 
 ## Apps
 
@@ -178,7 +178,7 @@ Refreshed daily from GitHub.
 
 Language stats exclude this profile and the opencodex fork. Public code may not include my research.
 
-Found something useful? Star its repository, or open an issue if something breaks.
+Found something useful? Star its repository, open an issue if something breaks, or [buy me a coffee](https://buymeacoffee.com/benedictusrey).
 
 <details>
   <summary>How this page updates</summary>
