@@ -8,7 +8,9 @@
 
 I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in their own windows. I'm also a PhD student in Nagoya, Japan, studying how wood breaks down with hyperspectral imaging, X-ray CT and Python.
 
-**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, the most-starred app · [Buy me a coffee](https://buymeacoffee.com/benedictusrey)
+**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, the most-starred app.
+
+<a href="https://buymeacoffee.com/benedictusrey"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa" alt="Sponsor on Buy Me a Coffee" /></a>
 
 ## Apps
 
@@ -178,7 +180,11 @@ Refreshed daily from GitHub.
 
 Language stats exclude this profile and the opencodex fork. Public code may not include my research.
 
-Found something useful? Star its repository, open an issue if something breaks, or [buy me a coffee](https://buymeacoffee.com/benedictusrey).
+> **Support independent apps**
+>
+> Every app here is free, ad-free, and built solo between PhD research. If one of them saves you time each day, a star helps others find it, and a coffee keeps updates shipping.
+>
+> <a href="https://buymeacoffee.com/benedictusrey"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa" alt="Sponsor on Buy Me a Coffee" /></a>
 
 <details>
   <summary>How this page updates</summary>
