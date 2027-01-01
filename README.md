@@ -6,9 +6,9 @@
 
 # Benedictus RH
 
-I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in their own windows. I'm also a PhD student in Nagoya, Japan, studying how wood breaks down with hyperspectral imaging, X-ray CT and Python.
+I build desktop apps that give Instagram, WhatsApp, YouTube, TikTok and X their own windows, along with AI tools for research and design. I'm also a PhD student in Nagoya, Japan, where I use hyperspectral imaging, X-ray CT and Python to study how wood breaks down.
 
-**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, the most-starred app.
+**Start with [IG Now](https://github.com/benedictusrey/IG-Now)**, my most-starred app.
 
 <a href="https://buymeacoffee.com/benedictusrey"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa" alt="Sponsor on Buy Me a Coffee" /></a>
 
@@ -58,14 +58,14 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 <table>
 <thead>
 <tr>
-<th align="left" width="635">App</th>
+<th align="left" width="635">Tool</th>
 <th align="left" width="130">Get it</th>
 <th align="center" width="80">Stars</th>
 </tr>
 </thead>
 <tbody>
 <tr>
-<td><img src="assets/apps/antigravity-monitor.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Antigravity-Monitor"><strong>Antigravity-Monitor</strong></a><br>Know your context and your model limits in Antigravity and VS Code.<br><sub>Needs Node.js 22+</sub></td>
+<td><img src="assets/apps/antigravity-monitor.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Antigravity-Monitor"><strong>Antigravity-Monitor</strong></a><br>Shows how much context you have used and how close you are to your model limits, in Antigravity and VS Code.<br><sub>Needs Node.js 22+</sub></td>
 <td><a href="https://github.com/benedictusrey/Antigravity-Monitor/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Antigravity-Monitor?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/Antigravity-Monitor/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 <td align="center"><a href="https://github.com/benedictusrey/Antigravity-Monitor/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/Antigravity-Monitor?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="Antigravity-Monitor stars"></a></td>
 </tr>
@@ -89,11 +89,6 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 
 ### Desktop utilities
 
-<div align="center">
-  <img src="assets/screenshots/monitormate-today.png" width="830" alt="MonitorMate's Today screen, with the daily light schedule and focus time.">
-  <br><sub>MonitorMate on Windows</sub>
-</div>
-
 <table>
 <thead>
 <tr>
@@ -104,38 +99,33 @@ I build desktop apps that keep Instagram, WhatsApp, YouTube, TikTok and X in the
 </thead>
 <tbody>
 <tr>
-<td><img src="assets/apps/markflow.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MarkFlow"><strong>MarkFlow</strong></a><br>Markdown editor with a familiar ribbon, live styling and a one-key preview. Files stay plain .md.<br><sub>Windows, macOS, Linux</sub></td>
+<td><img src="assets/apps/markflow.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MarkFlow"><strong>MarkFlow</strong></a><br>A Markdown editor with a familiar ribbon, live styling and a one-key preview. Your files stay plain .md.<br><sub>Windows, macOS, Linux</sub></td>
 <td><a href="https://github.com/benedictusrey/MarkFlow/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/MarkFlow?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/MarkFlow/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 <td align="center"><a href="https://github.com/benedictusrey/MarkFlow/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/MarkFlow?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="MarkFlow stars"></a></td>
 </tr>
 <tr>
-<td><img src="assets/apps/katabridge.png" width="40" alt=""> <a href="https://github.com/benedictusrey/KataBridge"><strong>KataBridge</strong></a><br>Offline Indonesian–English desktop dictionary paired with KBBI Edisi VI definitions.<br><sub>Windows, macOS, Linux</sub></td>
-<td><a href="https://github.com/benedictusrey/KataBridge/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/KataBridge?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/KataBridge/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
+<td><img src="assets/apps/katabridge.png" width="40" alt=""> <a href="https://github.com/benedictusrey/KataBridge"><strong>KataBridge</strong></a><br>An offline Indonesian and English dictionary, with definitions from KBBI Edisi VI.<br><sub>Windows, macOS, Linux</sub></td>
+<td><a href="https://github.com/benedictusrey/KataBridge/releases/tag/v1.1.0"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/KataBridge?filter=v*&amp;style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/KataBridge/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 <td align="center"><a href="https://github.com/benedictusrey/KataBridge/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/KataBridge?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="KataBridge stars"></a></td>
 </tr>
 <tr>
-<td><img src="assets/apps/monitormate.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MonitorMate"><strong>MonitorMate</strong></a><br>Display comfort, break reminders and focus time. Data stays on this PC.<br><sub>Windows x64. Mac and Linux get a reminder preview.</sub></td>
+<td><img src="assets/apps/monitormate.png" width="40" alt=""> <a href="https://github.com/benedictusrey/MonitorMate"><strong>MonitorMate</strong></a><br>Adjusts monitor brightness and color warmth, with break reminders and focus time. Your data stays on your PC.<br><sub>Windows x64. macOS and Linux get a smaller reminder preview.</sub></td>
 <td><a href="https://github.com/benedictusrey/MonitorMate/blob/main/docs/INSTALLATION.md"><strong>Preview build</strong></a><br><img src="https://img.shields.io/github/downloads/benedictusrey/MonitorMate/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 <td align="center"><a href="https://github.com/benedictusrey/MonitorMate/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/MonitorMate?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="MonitorMate stars"></a></td>
 </tr>
 <tr>
-<td><img src="assets/apps/tweak4windows.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Tweak4Windows"><strong>Tweak4Windows</strong></a><br>Reversible Windows tweaks, system inventory and maintenance previews, in one portable app.<br><sub>Windows 10/11, portable zip</sub></td>
+<td><img src="assets/apps/tweak4windows.png" width="40" alt=""> <a href="https://github.com/benedictusrey/Tweak4Windows"><strong>Tweak4Windows</strong></a><br>Reversible Windows tweaks, a system inventory and maintenance you can preview first, in one portable app.<br><sub>Windows 10 and 11, portable ZIP</sub></td>
 <td><a href="https://github.com/benedictusrey/Tweak4Windows/releases/latest"><strong>Download</strong></a><br><img src="https://img.shields.io/github/v/release/benedictusrey/Tweak4Windows?style=flat-square&amp;color=1E7F74" alt="Latest release"><br><img src="https://img.shields.io/github/downloads/benedictusrey/Tweak4Windows/total?style=flat-square&amp;color=7A4A2C" alt="Total downloads"></td>
 <td align="center"><a href="https://github.com/benedictusrey/Tweak4Windows/stargazers"><img src="https://img.shields.io/github/stars/benedictusrey/Tweak4Windows?style=flat-square&amp;label=%E2%98%85&amp;color=8A6100" alt="Tweak4Windows stars"></a></td>
 </tr>
 </tbody>
 </table>
 
-Found a bug or have an idea for one of these apps? Open an issue on that app's repository. [Browse all repositories](https://github.com/benedictusrey?tab=repositories)
+Found a bug or have an idea? Open an issue in that project's repository. [Browse all repositories](https://github.com/benedictusrey?tab=repositories)
 
 ## Research
 
-Software from my research on wood micro-CT scans.
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/benedictusrey/cleanCT/main/assets/banner/Main%20Hero%20Banner_cleanCT%20Flagship%20%283D%20Before%20%26%20After%29.jpeg" width="830" alt="cleanCT flagship view: 3D before and after metal-base removal on a micro-CT wood scan.">
-  <br><sub>cleanCT on a micro-CT wood scan</sub>
-</div>
+Software I built for my research on micro-CT scans of wood.
 
 <table>
 <thead>
@@ -183,19 +173,19 @@ Refreshed daily from GitHub.
   </a>
 </p>
 
-Language stats exclude this profile and the opencodex fork. Public code may not include my research.
+The language charts leave out this profile and my opencodex fork. They count public code only, so some of my research work may not appear.
 
 > **Support independent apps**
 >
-> Every app here is free, ad-free, and built solo between PhD research. If one of them saves you time each day, a star helps others find it, and a coffee keeps updates shipping.
+> Everything here is free, has no ads of its own, and is built by one person alongside a PhD. If something saves you time, a star helps others find it, and a coffee helps me keep it updated.
 >
 > <a href="https://buymeacoffee.com/benedictusrey"><img src="https://img.shields.io/badge/Sponsor-Buy%20Me%20a%20Coffee-2b3140?style=flat-square&logo=githubsponsors&logoColor=ea4aaa" alt="Sponsor on Buy Me a Coffee" /></a>
 
 <details>
   <summary>How this page updates</summary>
 
-A GitHub Actions workflow runs once a day. It regenerates the stats cards and the calendar, then commits the result. Built with [Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards), [3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib) and [Shields.io](https://github.com/badges/shields). The hero banner lives in this repository too, and the workflow does not regenerate it.
+A GitHub Actions workflow runs once a day. It redraws the stats cards and the calendar, then saves the result here. Built with [Summary Cards](https://github.com/vn7n24fzkq/github-profile-summary-cards), [3D Contrib](https://github.com/yoshi389111/github-profile-3d-contrib) and [Shields.io](https://github.com/badges/shields). The banner at the top is a fixed image, so the workflow leaves it alone.
 
-The [workflow](.github/workflows/profile-stats.yml) and [Dependabot](.github/dependabot.yml) settings are in this repository. Dependabot checks action updates weekly and opens pull requests for review.
+The [workflow](.github/workflows/profile-stats.yml) and [Dependabot](.github/dependabot.yml) settings are in this repository. Dependabot checks for action updates every week and opens pull requests for review.
 
 </details>
